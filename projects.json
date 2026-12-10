@@ -1,6 +1,13 @@
 {
   "projects": [
     {
+      "name": "Cowork",
+      "slug": "cowork",
+      "url": "https://cowork.misclaw.app",
+      "description": "Collaborate on manuscripts and PDFs — share drafts, highlight passages, and discuss revisions.",
+      "status": "live"
+    },
+    {
       "name": "MIS Scholar Calendar",
       "slug": "mis-calendar",
       "url": "https://mis-calendar.misclaw.app",
